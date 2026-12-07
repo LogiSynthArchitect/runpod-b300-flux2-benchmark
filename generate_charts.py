@@ -235,8 +235,12 @@ def chart_vram_headroom(rows):
         if r["h100_vram"] == 0:
             ax.text(x[i] - w/2, 4, "OOM\n>80GB", ha="center", va="bottom", fontsize=8.5, fontweight="bold", color=ACCENT_AMBER)
         else:
-            ax.text(x[i] - w/2, r["h100_vram_pct"] + 1.8, f"{r['h100_vram']:.0f}GB\n({r['h100_vram_pct']:.0f}%)",
-                    ha="center", va="bottom", fontsize=8.5, color=MUTED)
+            if r["h100_vram_pct"] >= 72:
+                ax.text(x[i] - w/2, r["h100_vram_pct"] - 9.5, f"{r['h100_vram']:.0f}GB\n({r['h100_vram_pct']:.0f}%)",
+                        ha="center", va="bottom", fontsize=8.5, fontweight="bold", color=TEXT)
+            else:
+                ax.text(x[i] - w/2, r["h100_vram_pct"] + 1.8, f"{r['h100_vram']:.0f}GB\n({r['h100_vram_pct']:.0f}%)",
+                        ha="center", va="bottom", fontsize=8.5, color=MUTED)
         ax.text(x[i] + w/2, r["b300_vram_pct"] + 1.8, f"{r['b300_vram']:.0f}GB\n({r['b300_vram_pct']:.0f}%)",
                 ha="center", va="bottom", fontsize=8.5, fontweight="bold", color=TEXT)
 
