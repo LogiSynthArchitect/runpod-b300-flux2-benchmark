@@ -1,0 +1,30 @@
+{
+  "preset_name": "flux2-dev-fp8-mlperf-protocol-v2",
+  "protocol_version": "1.0",
+  "description": "MLPerf-aligned FLUX.2-dev FP8 mixed benchmark preset: Track A (1024x1024 batch 1..32) + Track B (2048x2048 4MP VRAM cliff test) for RunPod B300 (288GB) vs H100 (80GB)",
+  "models": {
+    "diffusion_model": "flux2_dev_fp8mixed.safetensors",
+    "weight_dtype": "default",
+    "clip": "mistral_3_small_flux2_fp8.safetensors",
+    "clip_type": "flux2",
+    "vae": "flux2-vae.safetensors"
+  },
+  "generation": {
+    "steps": 28,
+    "sampler_name": "euler",
+    "guidance": 4.0,
+    "seed": 42,
+    "positive_prompt": "a dramatic architectural photograph of a modern glass research laboratory in the Swiss Alps at twilight, warm interior tungsten lights reflecting on fresh snow, ultra-crisp glass and steel textures, volumetric mist, sharp focus, 35mm cinema lens"
+  },
+  "sweeps": [
+    { "track": "A_1024_batch", "label": "1024_b1",  "width": 1024, "height": 1024, "batch_size": 1,  "repeats": 3 },
+    { "track": "A_1024_batch", "label": "1024_b2",  "width": 1024, "height": 1024, "batch_size": 2,  "repeats": 3 },
+    { "track": "A_1024_batch", "label": "1024_b4",  "width": 1024, "height": 1024, "batch_size": 4,  "repeats": 3 },
+    { "track": "A_1024_batch", "label": "1024_b8",  "width": 1024, "height": 1024, "batch_size": 8,  "repeats": 3 },
+    { "track": "A_1024_batch", "label": "1024_b16", "width": 1024, "height": 1024, "batch_size": 16, "repeats": 3 },
+    { "track": "A_1024_batch", "label": "1024_b32", "width": 1024, "height": 1024, "batch_size": 32, "repeats": 2, "min_vram_gb": 120 },
+    { "track": "B_4MP_cliff",  "label": "2048_b1",  "width": 2048, "height": 2048, "batch_size": 1,  "repeats": 3 },
+    { "track": "B_4MP_cliff",  "label": "2048_b2",  "width": 2048, "height": 2048, "batch_size": 2,  "repeats": 3 },
+    { "track": "B_4MP_cliff",  "label": "2048_b4",  "width": 2048, "height": 2048, "batch_size": 4,  "repeats": 2 }
+  ]
+}

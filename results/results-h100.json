@@ -1,0 +1,684 @@
+{
+  "protocol": "Sovereign Forge GPU Inference Benchmark Protocol v1.0",
+  "generated_at": "2026-12-07T02:00:07.966428+00:00",
+  "gpu_info": {
+    "gpu_name": "NVIDIA H100 80GB HBM3",
+    "vram_total_gb": 79.6,
+    "driver": "595.112.07"
+  },
+  "provenance": {
+    "comfyui_commit": "237920dcce5b",
+    "pytorch_version": "2.8.0.dev20250319+cu128",
+    "cuda_version": "12.8",
+    "model_sha256": {
+      "diffusion_model": {
+        "file": "flux2_dev_fp8mixed.safetensors",
+        "size_bytes": 35455599592,
+        "fingerprint_sha256": "f0b100bef2410f71"
+      },
+      "clip": {
+        "file": "mistral_3_small_flux2_fp8.safetensors",
+        "size_bytes": 18034640095,
+        "fingerprint_sha256": "439ee95764d325eb"
+      },
+      "vae": {
+        "file": "flux2-vae.safetensors",
+        "size_bytes": 336213556,
+        "fingerprint_sha256": "6f5bb2bf1af19fe5"
+      }
+    }
+  },
+  "hourly_rate_usd": 4.39,
+  "preset_name": "flux2-dev-fp8-mlperf-protocol-v2",
+  "warmup": {
+    "status": "ok",
+    "prompt_id": "4637dbd9-c00c-411f-9b64-8c4db6245d0b",
+    "images_count": 1,
+    "sample_files": [
+      "warmup_h100_00001_.png"
+    ],
+    "elapsed_s": 30.816,
+    "peak_vram_gb": 53.31,
+    "peak_vram_pct": 67.0,
+    "avg_gpu_util_pct": 49.9,
+    "peak_gpu_util_pct": 100.0,
+    "avg_power_w": 385.9,
+    "peak_power_w": 692.0
+  },
+  "results": [
+    {
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "hourly_rate_usd": 4.39,
+      "track": "A_1024_batch",
+      "label": "1024_b1",
+      "resolution": "1024x1024",
+      "batch_size": 1,
+      "n_ok": 3,
+      "n_target": 3,
+      "status": "ok",
+      "p50_batch_s": 14.671,
+      "p95_batch_s": 262.682,
+      "mean_batch_s": 106.502,
+      "sec_per_image": 14.671,
+      "images_per_sec": 0.0682,
+      "images_per_hour": 245.5,
+      "cost_per_1k_images_usd": 17.88,
+      "peak_vram_gb": 53.31,
+      "peak_vram_pct": 67.0,
+      "avg_gpu_util_pct": 65.6,
+      "avg_power_w": 491.3,
+      "error": ""
+    },
+    {
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "hourly_rate_usd": 4.39,
+      "track": "A_1024_batch",
+      "label": "1024_b2",
+      "resolution": "1024x1024",
+      "batch_size": 2,
+      "n_ok": 3,
+      "n_target": 3,
+      "status": "ok",
+      "p50_batch_s": 28.938,
+      "p95_batch_s": 48.695,
+      "mean_batch_s": 36.193,
+      "sec_per_image": 14.469,
+      "images_per_sec": 0.0691,
+      "images_per_hour": 248.8,
+      "cost_per_1k_images_usd": 17.64,
+      "peak_vram_gb": 53.34,
+      "peak_vram_pct": 67.0,
+      "avg_gpu_util_pct": 84.0,
+      "avg_power_w": 594.5,
+      "error": ""
+    },
+    {
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "hourly_rate_usd": 4.39,
+      "track": "A_1024_batch",
+      "label": "1024_b4",
+      "resolution": "1024x1024",
+      "batch_size": 4,
+      "n_ok": 3,
+      "n_target": 3,
+      "status": "ok",
+      "p50_batch_s": 57.572,
+      "p95_batch_s": 76.672,
+      "mean_batch_s": 64.482,
+      "sec_per_image": 14.393,
+      "images_per_sec": 0.0695,
+      "images_per_hour": 250.2,
+      "cost_per_1k_images_usd": 17.55,
+      "peak_vram_gb": 55.4,
+      "peak_vram_pct": 69.6,
+      "avg_gpu_util_pct": 88.6,
+      "avg_power_w": 615.6,
+      "error": ""
+    },
+    {
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "hourly_rate_usd": 4.39,
+      "track": "A_1024_batch",
+      "label": "1024_b8",
+      "resolution": "1024x1024",
+      "batch_size": 8,
+      "n_ok": 3,
+      "n_target": 3,
+      "status": "ok",
+      "p50_batch_s": 115.357,
+      "p95_batch_s": 145.656,
+      "mean_batch_s": 126.578,
+      "sec_per_image": 14.42,
+      "images_per_sec": 0.0693,
+      "images_per_hour": 249.5,
+      "cost_per_1k_images_usd": 17.6,
+      "peak_vram_gb": 50.75,
+      "peak_vram_pct": 63.8,
+      "avg_gpu_util_pct": 91.0,
+      "avg_power_w": 610.3,
+      "error": ""
+    },
+    {
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "hourly_rate_usd": 4.39,
+      "track": "A_1024_batch",
+      "label": "1024_b16",
+      "resolution": "1024x1024",
+      "batch_size": 16,
+      "n_ok": 3,
+      "n_target": 3,
+      "status": "ok",
+      "p50_batch_s": 234.105,
+      "p95_batch_s": 490.581,
+      "mean_batch_s": 328.364,
+      "sec_per_image": 14.632,
+      "images_per_sec": 0.0683,
+      "images_per_hour": 245.9,
+      "cost_per_1k_images_usd": 17.85,
+      "peak_vram_gb": 52.86,
+      "peak_vram_pct": 66.4,
+      "avg_gpu_util_pct": 79.2,
+      "avg_power_w": 545.8,
+      "error": ""
+    },
+    {
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "hourly_rate_usd": 4.39,
+      "track": "A_1024_batch",
+      "label": "1024_b32",
+      "resolution": "1024x1024",
+      "batch_size": 32,
+      "n_ok": 0,
+      "n_target": 2,
+      "status": "SKIPPED_VRAM",
+      "p50_batch_s": null,
+      "p95_batch_s": null,
+      "mean_batch_s": null,
+      "sec_per_image": null,
+      "images_per_sec": null,
+      "images_per_hour": null,
+      "cost_per_1k_images_usd": null,
+      "peak_vram_gb": 0.0,
+      "peak_vram_pct": 0.0,
+      "avg_gpu_util_pct": null,
+      "avg_power_w": null,
+      "error": "Requires >=120GB VRAM"
+    },
+    {
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "hourly_rate_usd": 4.39,
+      "track": "B_4MP_cliff",
+      "label": "2048_b1",
+      "resolution": "2048x2048",
+      "batch_size": 1,
+      "n_ok": 3,
+      "n_target": 3,
+      "status": "ok",
+      "p50_batch_s": 75.248,
+      "p95_batch_s": 366.25,
+      "mean_batch_s": 182.968,
+      "sec_per_image": 75.248,
+      "images_per_sec": 0.0133,
+      "images_per_hour": 47.9,
+      "cost_per_1k_images_usd": 91.65,
+      "peak_vram_gb": 60.97,
+      "peak_vram_pct": 76.6,
+      "avg_gpu_util_pct": 71.5,
+      "avg_power_w": 518.9,
+      "error": ""
+    },
+    {
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "hourly_rate_usd": 4.39,
+      "track": "B_4MP_cliff",
+      "label": "2048_b2",
+      "resolution": "2048x2048",
+      "batch_size": 2,
+      "n_ok": 3,
+      "n_target": 3,
+      "status": "ok",
+      "p50_batch_s": 158.882,
+      "p95_batch_s": 459.89,
+      "mean_batch_s": 268.614,
+      "sec_per_image": 79.441,
+      "images_per_sec": 0.0126,
+      "images_per_hour": 45.4,
+      "cost_per_1k_images_usd": 96.7,
+      "peak_vram_gb": 51.5,
+      "peak_vram_pct": 64.7,
+      "avg_gpu_util_pct": 75.0,
+      "avg_power_w": 520.7,
+      "error": ""
+    },
+    {
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "hourly_rate_usd": 4.39,
+      "track": "B_4MP_cliff",
+      "label": "2048_b4",
+      "resolution": "2048x2048",
+      "batch_size": 4,
+      "n_ok": 2,
+      "n_target": 2,
+      "status": "ok",
+      "p50_batch_s": 452.394,
+      "p95_batch_s": 583.394,
+      "mean_batch_s": 452.394,
+      "sec_per_image": 113.099,
+      "images_per_sec": 0.0088,
+      "images_per_hour": 31.7,
+      "cost_per_1k_images_usd": 138.49,
+      "peak_vram_gb": 50.61,
+      "peak_vram_pct": 63.6,
+      "avg_gpu_util_pct": 74.2,
+      "avg_power_w": 525.7,
+      "error": ""
+    }
+  ],
+  "raw_runs": {
+    "1024_b1": [
+      {
+        "status": "ok",
+        "prompt_id": "c60428f9-9da7-4e4b-83ec-317649e9bbee",
+        "images_count": 1,
+        "sample_files": [
+          "h100_1024_b1_s42_00001_.png"
+        ],
+        "elapsed_s": 0.268,
+        "peak_vram_gb": 50.75,
+        "peak_vram_pct": 63.8,
+        "avg_gpu_util_pct": 0.0,
+        "peak_gpu_util_pct": 0.0,
+        "avg_power_w": 237.8,
+        "peak_power_w": 237.8
+      },
+      {
+        "status": "ok",
+        "prompt_id": "abdf01dc-3b88-4b00-badb-9fd8b5da5fe0",
+        "images_count": 1,
+        "sample_files": [
+          "h100_1024_b1_s43_00001_.png"
+        ],
+        "elapsed_s": 36.316,
+        "peak_vram_gb": 53.31,
+        "peak_vram_pct": 67.0,
+        "avg_gpu_util_pct": 43.6,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 344.2,
+        "peak_power_w": 692.7
+      },
+      {
+        "status": "ok",
+        "prompt_id": "1bb1b3b4-5e20-4efb-97f6-9f5e1e7be054",
+        "images_count": 1,
+        "sample_files": [
+          "h100_1024_b1_s44_00001_.png"
+        ],
+        "elapsed_s": 14.596,
+        "peak_vram_gb": 53.31,
+        "peak_vram_pct": 67.0,
+        "avg_gpu_util_pct": 96.7,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 661.9,
+        "peak_power_w": 691.0
+      }
+    ],
+    "1024_b2": [
+      {
+        "status": "ok",
+        "prompt_id": "653978cf-2d42-46dd-bd72-2c6e3ae508ea",
+        "images_count": 2,
+        "sample_files": [
+          "h100_1024_b2_s42_00001_.png",
+          "h100_1024_b2_s42_00002_.png"
+        ],
+        "elapsed_s": 28.752,
+        "peak_vram_gb": 53.31,
+        "peak_vram_pct": 67.0,
+        "avg_gpu_util_pct": 97.0,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 675.7,
+        "peak_power_w": 697.9
+      },
+      {
+        "status": "ok",
+        "prompt_id": "03402cd7-a1bf-4260-bc5f-450379d559ca",
+        "images_count": 2,
+        "sample_files": [
+          "h100_1024_b2_s43_00001_.png",
+          "h100_1024_b2_s43_00002_.png"
+        ],
+        "elapsed_s": 50.89,
+        "peak_vram_gb": 53.34,
+        "peak_vram_pct": 67.0,
+        "avg_gpu_util_pct": 59.0,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 439.3,
+        "peak_power_w": 717.1
+      },
+      {
+        "status": "ok",
+        "prompt_id": "99d22912-c9ae-48f3-9cad-61601c04be83",
+        "images_count": 2,
+        "sample_files": [
+          "h100_1024_b2_s44_00001_.png",
+          "h100_1024_b2_s44_00002_.png"
+        ],
+        "elapsed_s": 28.938,
+        "peak_vram_gb": 53.31,
+        "peak_vram_pct": 67.0,
+        "avg_gpu_util_pct": 95.9,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 668.4,
+        "peak_power_w": 699.6
+      }
+    ],
+    "1024_b4": [
+      {
+        "status": "ok",
+        "prompt_id": "5ea4b69c-df9c-4e21-b884-e7e8f8a9c350",
+        "images_count": 4,
+        "sample_files": [
+          "h100_1024_b4_s42_00001_.png",
+          "h100_1024_b4_s42_00002_.png"
+        ],
+        "elapsed_s": 78.794,
+        "peak_vram_gb": 55.25,
+        "peak_vram_pct": 69.4,
+        "avg_gpu_util_pct": 72.7,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 517.9,
+        "peak_power_w": 764.1
+      },
+      {
+        "status": "ok",
+        "prompt_id": "eb8ff28d-cd29-4f56-863b-500309e0dff7",
+        "images_count": 4,
+        "sample_files": [
+          "h100_1024_b4_s43_00001_.png",
+          "h100_1024_b4_s43_00002_.png"
+        ],
+        "elapsed_s": 57.572,
+        "peak_vram_gb": 55.4,
+        "peak_vram_pct": 69.6,
+        "avg_gpu_util_pct": 96.2,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 662.9,
+        "peak_power_w": 695.5
+      },
+      {
+        "status": "ok",
+        "prompt_id": "ee7c37c5-4df6-4265-9455-2e9ebc24168b",
+        "images_count": 4,
+        "sample_files": [
+          "h100_1024_b4_s44_00001_.png",
+          "h100_1024_b4_s44_00002_.png"
+        ],
+        "elapsed_s": 57.08,
+        "peak_vram_gb": 55.4,
+        "peak_vram_pct": 69.6,
+        "avg_gpu_util_pct": 96.9,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 666.0,
+        "peak_power_w": 695.5
+      }
+    ],
+    "1024_b8": [
+      {
+        "status": "ok",
+        "prompt_id": "e33263e4-0986-4b22-b52f-6bd277d17622",
+        "images_count": 8,
+        "sample_files": [
+          "h100_1024_b8_s42_00001_.png",
+          "h100_1024_b8_s42_00002_.png"
+        ],
+        "elapsed_s": 149.023,
+        "peak_vram_gb": 50.75,
+        "peak_vram_pct": 63.8,
+        "avg_gpu_util_pct": 77.7,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 532.8,
+        "peak_power_w": 684.1
+      },
+      {
+        "status": "ok",
+        "prompt_id": "0e79683e-fa86-4db1-902c-07a078828aad",
+        "images_count": 8,
+        "sample_files": [
+          "h100_1024_b8_s43_00001_.png",
+          "h100_1024_b8_s43_00002_.png"
+        ],
+        "elapsed_s": 115.357,
+        "peak_vram_gb": 46.4,
+        "peak_vram_pct": 58.3,
+        "avg_gpu_util_pct": 97.5,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 648.8,
+        "peak_power_w": 682.8
+      },
+      {
+        "status": "ok",
+        "prompt_id": "658691cf-43a3-493f-b1ca-a3c5c7063899",
+        "images_count": 8,
+        "sample_files": [
+          "h100_1024_b8_s44_00001_.png",
+          "h100_1024_b8_s44_00002_.png"
+        ],
+        "elapsed_s": 115.353,
+        "peak_vram_gb": 46.4,
+        "peak_vram_pct": 58.3,
+        "avg_gpu_util_pct": 97.8,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 649.4,
+        "peak_power_w": 684.5
+      }
+    ],
+    "1024_b16": [
+      {
+        "status": "ok",
+        "prompt_id": "c95d04dc-9c24-4c8d-b7e6-9074f1c279b6",
+        "images_count": 16,
+        "sample_files": [
+          "h100_1024_b16_s42_00001_.png",
+          "h100_1024_b16_s42_00002_.png"
+        ],
+        "elapsed_s": 234.105,
+        "peak_vram_gb": 51.37,
+        "peak_vram_pct": 64.5,
+        "avg_gpu_util_pct": 96.6,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 640.7,
+        "peak_power_w": 694.7
+      },
+      {
+        "status": "ok",
+        "prompt_id": "39eb11b8-ca32-43a5-9d8e-483fdc7649ec",
+        "images_count": 16,
+        "sample_files": [
+          "h100_1024_b16_s43_00001_.png",
+          "h100_1024_b16_s43_00002_.png"
+        ],
+        "elapsed_s": 519.078,
+        "peak_vram_gb": 52.86,
+        "peak_vram_pct": 66.4,
+        "avg_gpu_util_pct": 43.4,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 352.5,
+        "peak_power_w": 689.0
+      },
+      {
+        "status": "ok",
+        "prompt_id": "15fa2be9-fc0c-4900-9b20-a1bf46271447",
+        "images_count": 16,
+        "sample_files": [
+          "h100_1024_b16_s44_00001_.png",
+          "h100_1024_b16_s44_00002_.png"
+        ],
+        "elapsed_s": 231.909,
+        "peak_vram_gb": 52.34,
+        "peak_vram_pct": 65.8,
+        "avg_gpu_util_pct": 97.6,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 644.3,
+        "peak_power_w": 696.1
+      }
+    ],
+    "2048_b1": [
+      {
+        "status": "ok",
+        "prompt_id": "fe0e70a7-5064-456b-b8c5-5564c3f2f761",
+        "images_count": 1,
+        "sample_files": [
+          "h100_2048_b1_s42_00001_.png"
+        ],
+        "elapsed_s": 75.071,
+        "peak_vram_gb": 44.18,
+        "peak_vram_pct": 55.5,
+        "avg_gpu_util_pct": 97.9,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 665.2,
+        "peak_power_w": 689.7
+      },
+      {
+        "status": "ok",
+        "prompt_id": "d693ab63-ccbb-457c-bc8b-e7c0c9f99498",
+        "images_count": 1,
+        "sample_files": [
+          "h100_2048_b1_s43_00001_.png"
+        ],
+        "elapsed_s": 398.584,
+        "peak_vram_gb": 60.97,
+        "peak_vram_pct": 76.6,
+        "avg_gpu_util_pct": 18.7,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 225.2,
+        "peak_power_w": 689.8
+      },
+      {
+        "status": "ok",
+        "prompt_id": "3870697f-a0b6-4f02-b238-9cdf32247f03",
+        "images_count": 1,
+        "sample_files": [
+          "h100_2048_b1_s44_00001_.png"
+        ],
+        "elapsed_s": 75.248,
+        "peak_vram_gb": 60.97,
+        "peak_vram_pct": 76.6,
+        "avg_gpu_util_pct": 97.8,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 666.4,
+        "peak_power_w": 692.8
+      }
+    ],
+    "2048_b2": [
+      {
+        "status": "ok",
+        "prompt_id": "94adba42-df2a-4329-be1f-00bf8e8fef8e",
+        "images_count": 2,
+        "sample_files": [
+          "h100_2048_b2_s42_00001_.png",
+          "h100_2048_b2_s42_00002_.png"
+        ],
+        "elapsed_s": 158.882,
+        "peak_vram_gb": 51.5,
+        "peak_vram_pct": 64.7,
+        "avg_gpu_util_pct": 95.0,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 628.1,
+        "peak_power_w": 692.8
+      },
+      {
+        "status": "ok",
+        "prompt_id": "d9ad54c9-d869-430c-a3e7-82b94be0cef4",
+        "images_count": 2,
+        "sample_files": [
+          "h100_2048_b2_s43_00001_.png",
+          "h100_2048_b2_s43_00002_.png"
+        ],
+        "elapsed_s": 493.335,
+        "peak_vram_gb": 50.83,
+        "peak_vram_pct": 63.9,
+        "avg_gpu_util_pct": 32.0,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 290.7,
+        "peak_power_w": 685.6
+      },
+      {
+        "status": "ok",
+        "prompt_id": "b627b640-1fe9-45b1-9cbb-a21d70c4963f",
+        "images_count": 2,
+        "sample_files": [
+          "h100_2048_b2_s44_00001_.png",
+          "h100_2048_b2_s44_00002_.png"
+        ],
+        "elapsed_s": 153.626,
+        "peak_vram_gb": 47.34,
+        "peak_vram_pct": 59.5,
+        "avg_gpu_util_pct": 97.9,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 643.3,
+        "peak_power_w": 689.7
+      }
+    ],
+    "2048_b4": [
+      {
+        "status": "ok",
+        "prompt_id": "bb7eec77-cc1c-4787-abb9-201f7dddfa2e",
+        "images_count": 4,
+        "sample_files": [
+          "h100_2048_b4_s42_00001_.png",
+          "h100_2048_b4_s42_00002_.png"
+        ],
+        "elapsed_s": 306.84,
+        "peak_vram_gb": 50.61,
+        "peak_vram_pct": 63.6,
+        "avg_gpu_util_pct": 97.6,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 653.6,
+        "peak_power_w": 693.3
+      },
+      {
+        "status": "ok",
+        "prompt_id": "c10471c3-f7d7-4b0b-88d4-5b939e29628c",
+        "images_count": 4,
+        "sample_files": [
+          "h100_2048_b4_s43_00001_.png",
+          "h100_2048_b4_s43_00002_.png"
+        ],
+        "elapsed_s": 597.949,
+        "peak_vram_gb": 50.51,
+        "peak_vram_pct": 63.5,
+        "avg_gpu_util_pct": 50.9,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 397.8,
+        "peak_power_w": 693.7
+      }
+    ],
+    "1024_b1_clean": [
+      {
+        "status": "ok",
+        "prompt_id": "df64ed1c-1620-4d52-a22f-3a3771f99332",
+        "images_count": 1,
+        "sample_files": [
+          "h100_1024_b1_clean_s142_00001_.png"
+        ],
+        "elapsed_s": 290.239,
+        "peak_vram_gb": 53.31,
+        "peak_vram_pct": 67.0,
+        "avg_gpu_util_pct": 5.5,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 151.3,
+        "peak_power_w": 690.2
+      },
+      {
+        "status": "ok",
+        "prompt_id": "b338a4c3-0fff-436a-8b5f-fa2f5c7e0cb1",
+        "images_count": 1,
+        "sample_files": [
+          "h100_1024_b1_clean_s143_00001_.png"
+        ],
+        "elapsed_s": 14.595,
+        "peak_vram_gb": 53.31,
+        "peak_vram_pct": 67.0,
+        "avg_gpu_util_pct": 96.1,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 660.6,
+        "peak_power_w": 694.0
+      },
+      {
+        "status": "ok",
+        "prompt_id": "8fd56968-b41b-4529-b5a0-4ef34e305255",
+        "images_count": 1,
+        "sample_files": [
+          "h100_1024_b1_clean_s144_00001_.png"
+        ],
+        "elapsed_s": 14.671,
+        "peak_vram_gb": 53.31,
+        "peak_vram_pct": 67.0,
+        "avg_gpu_util_pct": 95.1,
+        "peak_gpu_util_pct": 100.0,
+        "avg_power_w": 662.1,
+        "peak_power_w": 691.2
+      }
+    ]
+  }
+}
