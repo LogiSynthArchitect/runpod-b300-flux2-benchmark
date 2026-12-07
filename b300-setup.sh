@@ -35,7 +35,7 @@ PY
 )
 
 if [ "$NEED_CU130" = "yes" ]; then
-  log "Blackwell Ultra (sm_103) detected on CUDA < 13.0 — upgrading PyTorch to cu130 for native FP8/FP4/mxfp8 ops..."
+  log "Blackwell Ultra (sm_103) detected on CUDA < 13.0: upgrading PyTorch to cu130 for native FP8/FP4/mxfp8 ops..."
   pip install -q --upgrade torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu130 | tee -a "$LOG"
 fi
 

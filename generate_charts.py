@@ -15,7 +15,7 @@ SAMPLES_DIR = ROOT / "results" / "samples"
 OUT_DIR = ROOT / "results" / "charts"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
-# Palette — Dark Engineering Editorial
+# Palette: dark engineering editorial
 BG = "#0B0F17"
 PANEL = "#121826"
 GRID = "#222B3E"
@@ -154,10 +154,10 @@ def chart_cost_per_1k(rows):
         col = ACCENT_GREEN if r["b300_cost"] < r["h100_cost"] else TEXT
         ax.text(x[i] + w/2, r["b300_cost"] + 2.5, f"${r['b300_cost']:.2f}", ha="center", va="bottom", fontsize=9.5, fontweight="bold", color=col)
 
-    # Callout on 2048_b4 knockout
+    # Callout on 2048_b4 crossover
     idx = len(valid) - 1
     ax.annotate(
-        "4MP KNOCKOUT (2048_b4)\nB300 is 2.47× faster AND\n14.5% CHEAPER per 1k images!",
+        "4MP Crossover (2048_b4)\nB300 is 2.47x faster and\n14.5% cheaper per 1k images",
         xy=(x[idx] + w/2, b_cost[idx] + 8),
         xytext=(x[idx] - 2.3, 148),
         fontsize=10,
@@ -168,7 +168,7 @@ def chart_cost_per_1k(rows):
     )
 
     ax.legend(loc="upper left", frameon=True, facecolor=BG, edgecolor=GRID, fontsize=10.5)
-    fig.text(0.5, 0.01, "Lower is better · H100 wins $/1k on small 1024×1024 batches; B300 wins both speed & cost at 4MP batch=4 (H100 VRAM thrash cliff)",
+    fig.text(0.5, 0.01, "Lower is better | H100 costs less on small 1024x1024 batches; B300 wins both speed and cost at 4MP batch=4",
              ha="center", fontsize=9.5, color=MUTED)
     plt.tight_layout(rect=[0, 0.04, 1, 0.98])
     plt.savefig(OUT_DIR / "cost_per_1k_images.png", dpi=200)
@@ -190,8 +190,8 @@ def chart_p95_tail(rows):
 
     ax.set_xticks(x)
     ax.set_xticklabels(labels, fontsize=10.5, fontweight="bold")
-    ax.set_ylabel("p95 Batch Latency (Seconds · Lower is Better)", fontsize=11)
-    ax.set_title("Production SLA Predictability: p95 Tail Latency (H100 vs. B300)", fontsize=14.5, fontweight="bold", pad=14)
+    ax.set_ylabel("p95 Batch Latency (Seconds, Lower is Better)", fontsize=11)
+    ax.set_title("Tail Latency Predictability: p95 Batch Latency (H100 vs. B300)", fontsize=14.5, fontweight="bold", pad=14)
     ax.grid(axis="y", zorder=0)
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
@@ -202,7 +202,7 @@ def chart_p95_tail(rows):
         ax.text(x[i] + w/2, r["b300_p95"] + 10, f"{r['b300_p95']:.1f}s", ha="center", va="bottom", fontsize=9.5, fontweight="bold", color=TEXT)
 
     ax.legend(loc="upper left", frameon=True, facecolor=BG, edgecolor=GRID, fontsize=10.5)
-    fig.text(0.5, 0.01, "B300 keeps p95 within ~1% of p50 (zero VRAM offload stalls) — 2.3× to 7.8× tighter tail latency than 80 GB H100",
+    fig.text(0.5, 0.01, "B300 keeps p95 within 1% of p50 (no VRAM offload stalls), running 2.3x to 7.8x faster than 80 GB H100",
              ha="center", fontsize=9.5, color=MUTED)
     plt.tight_layout(rect=[0, 0.04, 1, 0.98])
     plt.savefig(OUT_DIR / "tail_latency_p95.png", dpi=200)
@@ -225,7 +225,7 @@ def chart_vram_headroom(rows):
     ax.set_xticks(x)
     ax.set_xticklabels(labels, fontsize=10.5, fontweight="bold")
     ax.set_ylabel("Peak VRAM Utilization (% of GPU HBM)", fontsize=11)
-    ax.set_title("HBM Headroom: Why B300 Unlocks Batch-32 Without Breaking a Sweat", fontsize=14.5, fontweight="bold", pad=14)
+    ax.set_title("Peak VRAM Utilization: 80 GB H100 vs. 288 GB B300", fontsize=14.5, fontweight="bold", pad=14)
     ax.set_ylim(0, 100)
     ax.grid(axis="y", zorder=0)
     ax.spines["top"].set_visible(False)
@@ -241,7 +241,7 @@ def chart_vram_headroom(rows):
                 ha="center", va="bottom", fontsize=8.5, fontweight="bold", color=TEXT)
 
     ax.legend(loc="upper right", frameon=True, facecolor=BG, edgecolor=GRID, fontsize=10)
-    fig.text(0.5, 0.01, "Even at 1024×1024 batch=32 (84.0 GB peak), B300 only uses 31.3% of its 268.6 GB HBM3e — leaving >184 GB free",
+    fig.text(0.5, 0.01, "At 1024x1024 batch=32 (84.0 GB peak), B300 uses 31.3% of its 268.6 GB HBM3e, leaving over 184 GB free",
              ha="center", fontsize=9.5, color=MUTED)
     plt.tight_layout(rect=[0, 0.04, 1, 0.98])
     plt.savefig(OUT_DIR / "vram_headroom.png", dpi=200)

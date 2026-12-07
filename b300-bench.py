@@ -322,7 +322,7 @@ def main() -> int:
     print("ComfyUI FLUX.2 node check: PASS", flush=True)
 
     # Phase 1: Cold Warmup (excluded from steady-state; uses distinct seed=1 to prevent ComfyUI cache hit on Run 0 seed=42)
-    print("Phase 1 — Cold warmup (1024x1024, batch=1, seed=1)...", flush=True)
+    print("Phase 1: Cold warmup (1024x1024, batch=1, seed=1)...", flush=True)
     warm_wf = build_workflow(preset, 1024, 1024, 1, 1, f"warmup_{args.tag}")
     warmup = run_job(args.comfy_url, warm_wf, total_vram)
     print(f"Warmup complete: {warmup}", flush=True)
